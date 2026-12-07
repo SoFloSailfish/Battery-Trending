@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-09-04T11:58:21.855Z",
+  "updated": "2026-12-07T17:53:28.462Z",
   "sites": [
     {
       "name": "Tower Pod",
@@ -2049,6 +2049,25 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Evidence",
+      "model": "C&D Tel 12-70",
+      "ah": 70,
+      "load": 20,
+      "ref": null,
+      "retail": null,
+      "strings": 1,
+      "jarLabels": [
+        "Jar1",
+        "Jar2",
+        "Jar3",
+        "Jar4"
+      ],
+      "jarCount": 4,
+      "conductance": [],
+      "voltage": [],
+      "temperature": []
     }
   ]
 }
