@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07T17:54:34.681Z",
+  "updated": "2026-12-09T21:28:19.534Z",
   "sites": [
     {
       "name": "Tower Pod",
@@ -2055,7 +2055,7 @@
       "model": "C&D Tel 12-70",
       "ah": 70,
       "load": 20,
-      "ref": null,
+      "ref": 1326,
       "retail": null,
       "strings": 1,
       "jarLabels": [
@@ -2065,9 +2065,39 @@
         "Jar4"
       ],
       "jarCount": 4,
-      "conductance": [],
-      "voltage": [],
-      "temperature": []
+      "conductance": [
+        {
+          "date": "2026-12-09",
+          "readings": [
+            1344,
+            1422,
+            1464,
+            1374
+          ]
+        }
+      ],
+      "voltage": [
+        {
+          "date": "2026-12-09",
+          "readings": [
+            12.816,
+            12.81,
+            12.82,
+            12.844
+          ]
+        }
+      ],
+      "temperature": [
+        {
+          "date": "2026-12-09",
+          "readings": [
+            73,
+            73,
+            73,
+            73
+          ]
+        }
+      ]
     }
   ]
 }
